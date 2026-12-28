@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "IntentContract_01ARZ3NDEKTSV4RRFFQ69G5FAV",
+  "kind": "IntentContract",
+  "lifecycle": "draft",
+  "revision": 1,
+  "createdAt": "2026-07-12T00:00:00.000Z",
+  "updatedAt": "2026-07-12T00:00:00.000Z",
+  "intent": "配布用PDFのメタデータを確認する",
+  "creator": "example",
+  "priority": "low",
+  "requestedCapabilities": ["read_repo"]
+}
